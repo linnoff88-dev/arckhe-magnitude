@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="guia-formato" content="2.1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Magnitude: rode no seu computador uma IA maior que a placa de vídeo</title>
 <meta name="description" content="Veja qual IA grande cabe no seu PC ou Mac antes de baixar. Kit grátis para escolher o modelo, instalar o Magnitude e ligar no Claude Code, Codex ou Hermes.">
 <meta property="og:title" content="Rode IA maior que a sua placa, com o Magnitude">
-<meta property="og:description" content="Veja o que cabe no seu computador antes de baixar. Grátis no inema.club.">
-<meta property="og:image" content="https://inematds.github.io/magnitude/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/magnitude/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/magnitude/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/magnitude/guia/es/">
+<meta property="og:description" content="Veja o que cabe no seu computador antes de baixar. Grátis no arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-magnitude/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-magnitude/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-magnitude/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-magnitude/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -19,18 +20,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -55,7 +56,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -68,11 +69,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -241,7 +242,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -319,7 +320,7 @@ h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spac
 .p-tit:focus{outline:none}
 .resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
 .resposta b{color:var(--amb-t)}
-body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#6C67BD 62%)}
 .parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
 
 /* o desenho em que a pessoa mexe */
@@ -502,9 +503,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
   <span class="marca">
     <a class="logo" href="#top">🧊 Magnitude</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-magnitude" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções"><a href="#quem">Por onde começar</a><a href="#passos">Como fazer</a><a href="#jeitos">4 perguntas</a><a href="#custos">Quanto custa</a><a href="#comecar">Pegue o kit</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
@@ -654,7 +653,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">Como fazer</p>
 <h4 class="faca-t">Instale, baixe um modelo e meça</h4></div>
 <ol class="faz">
-<li><div><h5>Você baixa</h5><p>O instalador para Mac, Windows ou Linux em <a href="https://magnitude.dev/download" target="_blank" rel="noopener">magnitude.dev/download</a>.</p></div><div><h5>Aparece</h5><p>Ao abrir, ele lê a máquina e mostra os modelos recomendados.</p></div><div><h5>Se der errado</h5><p>Não achou a placa? Atualize o driver e veja a <a href="https://github.com/inematds/magnitude/blob/main/kit/checklists" target="_blank" rel="noopener">lista do seu sistema</a>.</p></div></li>
+<li><div><h5>Você baixa</h5><p>O instalador para Mac, Windows ou Linux em <a href="https://magnitude.dev/download" target="_blank" rel="noopener">magnitude.dev/download</a>.</p></div><div><h5>Aparece</h5><p>Ao abrir, ele lê a máquina e mostra os modelos recomendados.</p></div><div><h5>Se der errado</h5><p>Não achou a placa? Atualize o driver e veja a <a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/checklists" target="_blank" rel="noopener">lista do seu sistema</a>.</p></div></li>
 <li><div><h5>Você escolhe</h5><p>Um modelo recomendado e clica em <b>Download</b>.</p></div><div><h5>Aparece</h5><p>O modelo carrega e o <b>Chat</b> abre.</p></div><div><h5>Se der errado</h5><p>O download falhou? Confira a internet e o espaço no disco, e clique em <b>Retry</b>.</p></div></li>
 <li><div><h5>Você mede</h5><p>Faça uma pergunta e abra <b>Settings → Usage</b>.</p></div><div><h5>Aparece</h5><p>A velocidade real, para comparar com a estimativa “Est.”.</p></div><div><h5>Se der errado</h5><p>Lento? Tente menos bits e feche outros programas.</p></div></li>
 </ol><h4 class="faca-t">Três modelos no mesmo pedido: uma torre em 3D</h4><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Modelo</th><th>Tipo</th><th>Nota dos criadores</th><th>O que saiu na demonstração</th></tr></thead><tbody><tr><th>Mistral 5 Nano 95B</th><td data-c="Tipo">MoE</td><td data-c="Nota dos criadores">62%</td><td data-c="O que saiu na demonstração">torre detalhada, em 23 minutos, a cerca de 70 tok/s</td></tr><tr><th>Qwen4 35B</th><td data-c="Tipo">MoE</td><td data-c="Nota dos criadores">43%</td><td data-c="O que saiu na demonstração">torre boa, feita de blocos</td></tr><tr><th>Muse Glimmer 1.5</th><td data-c="Tipo">denso, sem andares</td><td data-c="Nota dos criadores">60%</td><td data-c="O que saiu na demonstração">menos detalhada, na opinião de quem testou</td></tr></tbody></table></div><div class="quiz"><h4>Confira se ficou claro</h4>
@@ -698,7 +697,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p>Leo ligou o Claude Code ao Magnitude e depois fechou o Magnitude. O Claude Code parou. O que ele faz?</p>
 <div class="ops"><button type="button" data-q="A conta dele não tem problema. O caminho até ela é que passa pelo Magnitude.">Paga outra assinatura</button><button type="button" data-q="Não precisa. A configuração aponta para um programa que está fechado.">Reinstala o Claude Code</button><button type="button" data-q="ok|Certo. Enquanto está conectado, tudo passa por ele. A outra saída é desconectar e reabrir o Claude Code.">Abre o Magnitude</button></div>
 <p class="dito" aria-live="polite"></p></div><div class="fundo"><h4>Mais fundo</h4>
-<details><summary>O que muda em cada ferramenta?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Ferramenta</th><th>O que o Connect muda</th><th>Precisa do Magnitude aberto?</th></tr></thead><tbody><tr><th>Claude Code</th><td data-c="O que o Connect muda">a configuração geral dele</td><td data-c="Precisa do Magnitude aberto?">sim, para tudo</td></tr><tr><th>Codex</th><td data-c="O que o Connect muda">a configuração geral e uma lista de modelos</td><td data-c="Precisa do Magnitude aberto?">sim, para tudo</td></tr><tr><th>Hermes</th><td data-c="O que o Connect muda">acrescenta um provedor</td><td data-c="Precisa do Magnitude aberto?">só para o modelo local</td></tr></tbody></table></div><p>Os nomes dos arquivos e os comandos estão no <a href="https://github.com/inematds/magnitude/blob/main/kit/CONECTAR.md" target="_blank" rel="noopener">guia de conexão do kit</a>.</p></details>
+<details><summary>O que muda em cada ferramenta?</summary><div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Ferramenta</th><th>O que o Connect muda</th><th>Precisa do Magnitude aberto?</th></tr></thead><tbody><tr><th>Claude Code</th><td data-c="O que o Connect muda">a configuração geral dele</td><td data-c="Precisa do Magnitude aberto?">sim, para tudo</td></tr><tr><th>Codex</th><td data-c="O que o Connect muda">a configuração geral e uma lista de modelos</td><td data-c="Precisa do Magnitude aberto?">sim, para tudo</td></tr><tr><th>Hermes</th><td data-c="O que o Connect muda">acrescenta um provedor</td><td data-c="Precisa do Magnitude aberto?">só para o modelo local</td></tr></tbody></table></div><p>Os nomes dos arquivos e os comandos estão no <a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/CONECTAR.md" target="_blank" rel="noopener">guia de conexão do kit</a>.</p></details>
 <details><summary>Quais outras ferramentas conectam?</summary><p>Pi, OpenCode, OpenClaw, Oh My Pi e Cline também têm o botão. As outras podem usar a API compatível com a da OpenAI, um endereço no seu computador que recebe os pedidos.</p></details>
 <details><summary>Os meus arquivos saem do computador?</summary><p>Com o modelo local, não: o projeto diz que pedidos e arquivos ficam na máquina e que a internet só é usada para baixar. Se você escolher um modelo da sua conta, o pedido vai para a empresa, como antes.</p></details>
 <details><summary>Dá para usar de outro computador da casa?</summary><p>Dá, ligando o acesso pela rede nas configurações e usando a chave que o programa mostra. Não abra isso para a internet.</p></details>
@@ -729,8 +728,8 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="ops"><button type="button" data-q="ok|Certo. Foi uma máquina, um modelo e duas rodadas. Vale testar na sua.">Pouco: é um indício</button><button type="button" data-q="Outra placa e outra versão podem mudar o resultado.">Será mais rápido no meu</button><button type="button" data-q="Não. Ele rodou o mesmo modelo e usou menos memória da placa.">O Strata não presta</button></div>
 <p class="dito" aria-live="polite"></p></div><div class="fundo"><h4>Mais fundo</h4>
 <details><summary>Como foi esse teste?</summary><p>Foi publicado em 23/12/2026 no <a href="https://dev.to/mouseannoying/running-a-35b-llm-on-a-mini-pc-part-two-introducing-strata-589k" target="_blank" rel="noopener">dev.to</a>, por uma pessoa que usa os dois. Ela usou um mini PC com placa integrada Radeon 890M e 64 GB de RAM, o Qwen4 35B em 3 bits, Magnitude 0.3.28 e Strata 0.2.40. A decodificação especulativa, que adianta palavras, estava desligada nos dois. O tempo total foi de 113,6 a 116,6 segundos contra 123,9 a 128,1.</p></details>
-<details><summary>Há resultado contrário?</summary><p>Há, contra outro programa. Na versão 0.3.1, uma pessoa com RTX 5080 mediu 25,6 tokens por segundo no Magnitude e 79,5 no Ollama, com o mesmo arquivo. O <a href="https://github.com/magnitudedev/magnitude/issues/269" target="_blank" rel="noopener">relato</a> foi fechado. O programa mudou muito desde então.</p></details>
-<details><summary>Onde aprendo o Strata?</summary><p>No nosso <a href="https://inematds.github.io/strata-no-seu-pc/guia/" target="_blank" rel="noopener">guia Strata no Seu PC</a>, também grátis.</p></details>
+<details><summary>Há resultado contrário?</summary><p>Há, contra outro programa. Na versão 0.3.1, uma pessoa com RTX 5080 mediu 25,6 tokens por segundo no Magnitude e 79,5 no Ollama, com o mesmo arquivo. O <a href="https://github.com/magnitudedev/arckhe-magnitude/issues/269" target="_blank" rel="noopener">relato</a> foi fechado. O programa mudou muito desde então.</p></details>
+<details><summary>Onde aprendo o Strata?</summary><p>No nosso <a href="https://linnoff88-dev.github.io/arckhe-magnitude/guia/" target="_blank" rel="noopener">guia Strata no Seu PC</a>, também grátis.</p></details>
 </div><p class="analogia"><b>Como no dia a dia:</b> dois carros com o mesmo consumo na propaganda gastam diferente no seu trajeto. Só o seu trajeto decide.</p>
 <p class="guarde"><span>Guarde isto</span> Mesmo modelo, mesma pergunta, na sua máquina: aí a comparação vale.</p>
 </article>
@@ -797,16 +796,16 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <p class="sub">Este kit serve para você escolher, instalar e ligar uma IA grande no seu computador sem baixar à toa e sem perder a sua configuração. Para isso, você recebe tudo o que está na lista abaixo. É grátis e está em português.</p>
 <div class="duas">
 <div class="bloco"><h3>As peças principais</h3><ul class="lista sim">
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/kit/qual_maquina.py" target="_blank" rel="noopener">Leitor da sua máquina</a></strong><span>vê RAM, placa e disco e mostra a linha mais próxima da tabela. Avisa quando não há máquina parecida.</span></div></li>
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/kit/TABELA.md" target="_blank" rel="noopener">Tabela de máquinas e modelos</a></strong><span>7 computadores e 4 modelos, com data, versão e quem mediu.</span></div></li>
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/kit/CONECTAR.md" target="_blank" rel="noopener">Guia de conexão</a></strong><span>o que muda no Claude Code, no Codex e no Hermes, a cópia antes e como voltar.</span></div></li>
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/kit/copia_config.py" target="_blank" rel="noopener">Cópia e volta da configuração</a></strong><span>guarda os arquivos antes de conectar, mostra o que mudou e traz de volta sem apagar nada.</span></div></li>
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/kit/checklists" target="_blank" rel="noopener">Listas para Mac, Windows e Linux</a></strong><span>o que conferir antes, a instalação, o primeiro uso e como tirar.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/qual_maquina.py" target="_blank" rel="noopener">Leitor da sua máquina</a></strong><span>vê RAM, placa e disco e mostra a linha mais próxima da tabela. Avisa quando não há máquina parecida.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/TABELA.md" target="_blank" rel="noopener">Tabela de máquinas e modelos</a></strong><span>7 computadores e 4 modelos, com data, versão e quem mediu.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/CONECTAR.md" target="_blank" rel="noopener">Guia de conexão</a></strong><span>o que muda no Claude Code, no Codex e no Hermes, a cópia antes e como voltar.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/copia_config.py" target="_blank" rel="noopener">Cópia e volta da configuração</a></strong><span>guarda os arquivos antes de conectar, mostra o que mudou e traz de volta sem apagar nada.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/checklists" target="_blank" rel="noopener">Listas para Mac, Windows e Linux</a></strong><span>o que conferir antes, a instalação, o primeiro uso e como tirar.</span></div></li>
 </ul></div>
 <div class="bloco"><h3>O que vem junto</h3><ul class="lista sim">
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/kit/DICAS.md" target="_blank" rel="noopener">15 dicas</a></strong><span>bits, disco, estimativa, licença do modelo e outras pegadinhas.</span></div></li>
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Playbook</a></strong><span>o caminho inteiro, da pasta vazia à ferramenta ligada, com o que conferir em cada passo.</span></div></li>
-<li><div><strong><a href="https://github.com/inematds/magnitude/blob/main/FATOS.md" target="_blank" rel="noopener">Ficha de fatos</a></strong><span>cada número com a fonte e a data.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/kit/DICAS.md" target="_blank" rel="noopener">15 dicas</a></strong><span>bits, disco, estimativa, licença do modelo e outras pegadinhas.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Playbook</a></strong><span>o caminho inteiro, da pasta vazia à ferramenta ligada, com o que conferir em cada passo.</span></div></li>
+<li><div><strong><a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/FATOS.md" target="_blank" rel="noopener">Ficha de fatos</a></strong><span>cada número com a fonte e a data.</span></div></li>
 <li><div><strong>Testes automáticos</strong><span>conferem as 7 máquinas, placas antigas, valores inválidos e a volta da configuração.</span></div></li>
 </ul></div>
 </div>
@@ -826,13 +825,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt">Baixe o repositório https://github.com/inematds/magnitude para uma pasta nova e me explique em poucas frases o que ele faz. Depois rode o script kit/qual_maquina.py, que só lê a memória, a placa e o disco, e me mostre o resultado em linguagem simples: qual máquina da tabela é a mais próxima da minha e quais modelos cabem no meu disco. Lembre que a velocidade é medição dos criadores do Magnitude. Não instale o Magnitude e não baixe nenhum modelo sem o meu sim. Se eu decidir continuar, siga a lista do meu sistema em kit/checklists, um passo por vez, e use kit/copia_config.py para guardar a minha configuração antes de conectar qualquer ferramenta.</pre>
+<pre id="pedidoTxt">Baixe o repositório https://github.com/linnoff88-dev/arckhe-magnitude para uma pasta nova e me explique em poucas frases o que ele faz. Depois rode o script kit/qual_maquina.py, que só lê a memória, a placa e o disco, e me mostre o resultado em linguagem simples: qual máquina da tabela é a mais próxima da minha e quais modelos cabem no meu disco. Lembre que a velocidade é medição dos criadores do Magnitude. Não instale o Magnitude e não baixe nenhum modelo sem o meu sim. Se eu decidir continuar, siga a lista do meu sistema em kit/checklists, um passo por vez, e use kit/copia_config.py para guardar a minha configuração antes de conectar qualquer ferramenta.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Mexa no quadro da <a href="#parte-1">pergunta 1</a>. Você escolhe uma máquina e vê os números.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">O kit está em <a href="https://github.com/inematds/magnitude" target="_blank" rel="noopener">github.com/inematds/magnitude</a>. O programa, com instalador pronto, está em <a href="https://magnitude.dev/download" target="_blank" rel="noopener">magnitude.dev/download</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/magnitude/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/magnitude/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">O kit está em <a href="https://github.com/linnoff88-dev/arckhe-magnitude" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-magnitude</a>. O programa, com instalador pronto, está em <a href="https://magnitude.dev/download" target="_blank" rel="noopener">magnitude.dev/download</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -868,18 +867,18 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 
 <section class="fecho"><div class="wrap">
 <h2>Qual tarefa você faria com uma IA que não cobra por pergunta?</h2>
-<p>O guia e o kit são grátis no inema.club, direto na internet.</p>
+<p>O guia e o kit são grátis no arckhe, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
-<p class="tresv"><a href="#jeitos">Ver as 4 perguntas</a> <span>·</span> <a href="https://github.com/inematds/magnitude/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a> <span>·</span> <a href="https://inematds.github.io/strata-no-seu-pc/guia/" target="_blank" rel="noopener">Guia do Strata</a></p>
+<p class="tresv"><a href="#jeitos">Ver as 4 perguntas</a> <span>·</span> <a href="https://github.com/linnoff88-dev/arckhe-magnitude/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a> <span>·</span> <a href="https://linnoff88-dev.github.io/arckhe-magnitude/guia/" target="_blank" rel="noopener">Guia do Strata</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Magnitude · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/magnitude" target="_blank" rel="noopener">GitHub</a>
+    <span>Magnitude · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-magnitude" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-magnitude" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

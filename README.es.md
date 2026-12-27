@@ -1,6 +1,6 @@
 # 🧊 Magnitude: ejecuta una IA más grande que tu tarjeta
 
-[![Magnitude](guia/assets/banner-es.jpg)](https://inematds.github.io/magnitude/guia/es/)
+[![Magnitude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-magnitude/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ El kit está en portugués.
 
 ## 📖 Guía de uso
 
-https://inematds.github.io/magnitude/guia/es/
+https://linnoff88-dev.github.io/arckhe-magnitude/guia/es/
 
 Para repetir el camino desde cero: [PLAYBOOK.es.md](PLAYBOOK.es.md).
 
@@ -23,7 +23,7 @@ Este kit no es oficial. El programa está en [magnitudedev/magnitude](https://gi
 
 Pega esto en Claude Code, en Codex o en otra IA que trabaje con los archivos de tu computadora:
 
-> Descarga el repositorio https://github.com/inematds/magnitude en una carpeta nueva y explícame en pocas frases qué hace. Después ejecuta el script kit/qual_maquina.py, que solo lee la memoria, la tarjeta y el disco, y muéstrame el resultado en lenguaje sencillo. No instales Magnitude ni descargues ningún modelo sin mi autorización.
+> Descarga el repositorio https://github.com/linnoff88-dev/arckhe-magnitude en una carpeta nueva y explícame en pocas frases qué hace. Después ejecuta el script kit/qual_maquina.py, que solo lee la memoria, la tarjeta y el disco, y muéstrame el resultado en lenguaje sencillo. No instales Magnitude ni descargues ningún modelo sin mi autorización.
 
 ## Cuánto cuesta
 
@@ -65,7 +65,7 @@ Este kit sirve para que elijas, instales y conectes una IA grande en tu computad
 Necesita Python 3.8 o más reciente. No hay dependencias.
 
 ```sh
-git clone https://github.com/inematds/magnitude.git
+git clone https://github.com/linnoff88-dev/arckhe-magnitude.git
 cd magnitude
 python3 kit/qual_maquina.py
 ```
@@ -95,7 +95,7 @@ Son 21 pruebas. El 26/12/2026 pasaron en Linux ARM64. En Mac y en Windows los sc
 
 ## Mira también
 
-[Strata no Seu PC](https://inematds.github.io/strata-no-seu-pc/guia/es/): la misma idea con otro programa.
+[Strata no Seu PC](https://linnoff88-dev.github.io/arckhe-magnitude/guia/es/): la misma idea con otro programa.
 
 ## Licencia
 

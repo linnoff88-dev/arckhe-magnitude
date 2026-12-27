@@ -1,6 +1,6 @@
 # 🧊 Magnitude: run an AI bigger than your graphics card
 
-[![Magnitude](guia/assets/banner-en.jpg)](https://inematds.github.io/magnitude/guia/en/)
+[![Magnitude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-magnitude/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ The kit is in Portuguese.
 
 ## 📖 User guide
 
-https://inematds.github.io/magnitude/guia/en/
+https://linnoff88-dev.github.io/arckhe-magnitude/guia/en/
 
 To repeat the whole path from scratch: [PLAYBOOK.en.md](PLAYBOOK.en.md).
 
@@ -23,7 +23,7 @@ This kit is not official. The program is at [magnitudedev/magnitude](https://git
 
 Paste this into Claude Code, Codex or another AI that works with the files on your computer:
 
-> Download the repository https://github.com/inematds/magnitude into a new folder and explain in a few sentences what it does. Then run the script kit/qual_maquina.py, which only reads the memory, the graphics card and the disk, and show me the result in plain language. Do not install Magnitude and do not download any model until I approve it.
+> Download the repository https://github.com/linnoff88-dev/arckhe-magnitude into a new folder and explain in a few sentences what it does. Then run the script kit/qual_maquina.py, which only reads the memory, the graphics card and the disk, and show me the result in plain language. Do not install Magnitude and do not download any model until I approve it.
 
 ## How much it costs
 
@@ -65,7 +65,7 @@ This kit helps you choose, install and connect a large AI on your computer. It h
 You need Python 3.8 or newer. There are no dependencies.
 
 ```sh
-git clone https://github.com/inematds/magnitude.git
+git clone https://github.com/linnoff88-dev/arckhe-magnitude.git
 cd magnitude
 python3 kit/qual_maquina.py
 ```
@@ -95,7 +95,7 @@ There are 21 tests. On 26/12/2026 they passed on Linux ARM64. The scripts have n
 
 ## See also
 
-[Strata on Your PC](https://inematds.github.io/strata-no-seu-pc/guia/en/): the same idea with another program.
+[Strata on Your PC](https://linnoff88-dev.github.io/arckhe-magnitude/guia/en/): the same idea with another program.
 
 ## License
 

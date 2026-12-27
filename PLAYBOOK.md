@@ -1,6 +1,6 @@
 # PLAYBOOK: da pasta vazia à IA local ligada na sua ferramenta
 
-Guia: https://inematds.github.io/magnitude/guia/ · Quem faz: 🧠 você · ⚙️ programa · 🤖 Claude Code ou Codex
+Guia: https://linnoff88-dev.github.io/arckhe-magnitude/guia/ · Quem faz: 🧠 você · ⚙️ programa · 🤖 Claude Code ou Codex
 
 ## 1. O que você vai construir
 
@@ -43,7 +43,7 @@ magnitude/
 ### Passo 1: pegar o kit e conferir 🤖
 
 ```sh
-git clone https://github.com/inematds/magnitude.git
+git clone https://github.com/linnoff88-dev/arckhe-magnitude.git
 cd magnitude
 python3 -m unittest discover -s kit/testes
 ```
@@ -137,5 +137,5 @@ python3 kit/copia_config.py voltar hermes
 
 ## 7. Próximos passos
 
-- Compare com o [Strata](https://inematds.github.io/strata-no-seu-pc/guia/), com o mesmo modelo e as mesmas perguntas.
+- Compare com o [Strata](https://linnoff88-dev.github.io/arckhe-magnitude/guia/), com o mesmo modelo e as mesmas perguntas.
 - A tabela dos criadores mudou? Atualize `kit/maquinas.json` e `kit/TABELA.md` e rode os testes. Eles falham se os dois ficarem diferentes.

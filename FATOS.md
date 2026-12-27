@@ -29,7 +29,7 @@ Porcentagem em relação ao melhor modelo do momento, pelo índice da Epoch AI o
 - Strata: MIT, cerca de 69 mil estrelas, versão 0.2.44, de 25/12/2026. Aplicativo para Windows, Linux e Mac. NVIDIA GTX 10 em diante, AMD, Intel Arc e chip Apple. ([README do Strata](https://github.com/Niko1221/Strata))
 - Teste independente publicado em 23/12/2026 no dev.to: mini PC com Radeon 890M e 64 GB, Qwen4 35B em IQ3_XXS, sem decodificação especulativa. Magnitude 0.3.28: 20,6 a 20,9 tok/s, 113,6 a 116,6 s no total. Strata 0.2.40: 16,9 a 18,0 tok/s, 123,9 a 128,1 s. O Strata usou cerca de 1,5 GiB a menos de placa e deixou de 8 a 9 GiB a menos de RAM livre. Uma máquina, duas rodadas de cada: indício.
 - A tabela dos criadores usa decodificação especulativa ligada. Os dois conjuntos de números não se comparam.
-- Relato contrário: RTX 5080 16 GB, versão 0.3.1, 25,6 tok/s contra 79,5 no Ollama com o mesmo arquivo. Fechado. ([relato 269](https://github.com/magnitudedev/magnitude/issues/269))
+- Relato contrário: RTX 5080 16 GB, versão 0.3.1, 25,6 tok/s contra 79,5 no Ollama com o mesmo arquivo. Fechado. ([relato 269](https://github.com/magnitudedev/arckhe-magnitude/issues/269))
 
 ## Demonstração de terceiros
 

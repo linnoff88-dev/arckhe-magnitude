@@ -7,7 +7,7 @@ Da documentação oficial, lida em 26/12/2026, salvo quando dito.
 3. **Caber inteiro na placa é o mais rápido.** Ler da RAM ou do SSD faz o modelo rodar, mas mais devagar.
 4. **2 bits baixa menos; 4 bits fica mais perto do original.** No Mistral 5 Nano 95B, uma demonstração mostrou 33,1 GB em 2 bits, 44,3 GB em 3 bits e 61,9 GB em 4 bits.
 5. **"Est." é estimativa.** O aplicativo calcula a velocidade para uma conversa longa. Não é medição. Veja a velocidade real em **Settings → Usage**.
-6. **Compare antes de confiar.** Um usuário com RTX 5080 mediu 25,6 tok/s contra 79,5 no Ollama, com o mesmo arquivo, na versão 0.3.1 ([relato 269](https://github.com/magnitudedev/magnitude/issues/269)). O relato foi fechado e a versão já mudou muito. Vale o hábito: teste os dois na sua máquina.
+6. **Compare antes de confiar.** Um usuário com RTX 5080 mediu 25,6 tok/s contra 79,5 no Ollama, com o mesmo arquivo, na versão 0.3.1 ([relato 269](https://github.com/magnitudedev/arckhe-magnitude/issues/269)). O relato foi fechado e a versão já mudou muito. Vale o hábito: teste os dois na sua máquina.
 7. **Mais RAM ajuda.** Mais especialistas ficam na memória e menos saem do SSD. No Mac, a memória é dividida com o sistema e os outros programas.
 8. **Deixe folga no disco.** O maior modelo da tabela pede 258 GB. SSD NVMe rápido ajuda quando o modelo não cabe na memória.
 9. **O SSD não gasta com isso.** A leitura do modelo não grava nada nele. O download, sim, grava uma vez.
